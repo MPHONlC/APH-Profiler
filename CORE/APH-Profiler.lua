@@ -35,7 +35,7 @@ APHProfilerCore = APHProfilerCore or {}
 local APHP = APHProfilerCore
 
 APHP.name = "APH-Profiler"
-APHP.VERSION = "2026.12.08.22.55"
+APHP.VERSION = "2026.12.09.01.04"
 APHP.KEYBIND_LAYER = "APH-Profiler"
 
 function APHP.L(key, ...)
