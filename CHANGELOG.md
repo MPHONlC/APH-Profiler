@@ -1,4 +1,4 @@
-### Version 2026.12.08.22.31 [ December 8th 2026 ]
+### Version 2026.12.08.22.55 [ December 8th 2026 ]
 *   **Technical Style & Logic:**
     *   Reading a recording uses LibAPH's adaptive frame budget instead of setting it for every add-on. (older LibAPH: as before)
     *   Fonts follow gamepad mode on PC. (console only before)
