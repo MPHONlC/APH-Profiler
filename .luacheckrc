@@ -1,4 +1,5 @@
 std = "lua51"
+exclude_files = {".github/**/*.lua"}
 globals = {
 	"APHProfilerCore",
 	"SLASH_COMMANDS",
