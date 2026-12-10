@@ -101,10 +101,10 @@ jobs:
         with:
           addon_name: 'APH-Profiler'
 
-      - name: Build addon zip (excludes anything in .build-ignore)
+      - name: Build addon zip (manifest files, BuildHash.lua, CHANGELOG.md, LICENSE.md)
         run: |
           mkdir -p /tmp/build/APH-Profiler
-          rsync -a --exclude-from=.build-ignore --exclude='.*' --exclude='__*' ./ /tmp/build/APH-Profiler/
+          python3 .github/scripts/build_zip.py ./ /tmp/build/APH-Profiler
           cd /tmp/build && zip -r APH-Profiler-${{ steps.version.outputs.display_version }}.zip APH-Profiler
           echo "zip_file=/tmp/build/APH-Profiler-${{ steps.version.outputs.display_version }}.zip" >> "$GITHUB_ENV"
 
